@@ -9,11 +9,12 @@ import re
 
 
 # %%
-source_file = '../source/HDR25_Composite_indices_complete_time_series.csv'
+# https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Composite_indices_complete_time_series.csv
+source_file = '../source/HDR26_Composite_indices_complete_time_series.csv'
 
 
 # %%
-# !head ../source/HDR25_Composite_indices_complete_time_series.csv
+# !head ../source/HDR26_Composite_indices_complete_time_series.csv
 
 
 # %%
